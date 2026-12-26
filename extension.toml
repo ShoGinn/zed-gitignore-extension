@@ -1,8 +1,8 @@
 id = "gitignore-template-snippets"
 name = "Gitignore Template Snippets"
-description = "GitHub's project and global .gitignore templates for Zed's Git Ignore language."
-version = "0.1.0"
+description = "GitHub's project and global .gitignore templates for Zed."
+version = "0.1.1"
 schema_version = 1
 authors = ["Scott Ginn"]
 repository = "https://github.com/ShoGinn/zed-gitignore-extension"
-snippets = "snippets/git ignore.json"
+snippets = ["snippets/gitignore.json", "snippets/git ignore.json"]
