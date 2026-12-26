@@ -10,8 +10,8 @@ def main():
     parser.add_argument("upstream", type=Path, help="path to a github/gitignore checkout")
     args = parser.parse_args()
 
-    project_templates = sorted(args.upstream.glob("*.gitignore"))
-    global_templates = sorted((args.upstream / "Global").glob("*.gitignore"))
+    project_templates = sorted(args.upstream.glob("*.gitignore"), key=lambda path: path.name)
+    global_templates = sorted((args.upstream / "Global").glob("*.gitignore"), key=lambda path: path.name)
     if not project_templates or not global_templates:
         parser.error("expected .gitignore templates at the checkout root and in Global/")
 
